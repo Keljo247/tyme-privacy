@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Privacy Policy for TYME - Digital Discipline and Control, an offline-first Android app blocker and focus timer." />
-  <title>Privacy Policy — TYME: Digital Discipline and Control</title>
+  <meta name="description" content="Privacy Policy for TyME - Digital Discipline and Control, an offline-first Android app blocker and focus timer." />
+  <title>Privacy Policy — TyME: Digital Discipline and Control</title>
   <style>
     :root {
       --bg: #f6f8fb;
@@ -241,19 +241,18 @@
     <header class="hero">
       <span class="eyebrow">100% Offline &amp; On-Device</span>
       <h1>Privacy Policy</h1>
-      <p class="subtitle">TYME – Digital Discipline and Control (Android)</p>
+      <p class="subtitle">TyME – Digital Discipline and Control (Android)</p>
       <div class="meta-grid">
         <div><strong>Package ID:</strong> <code>com.keljomara.tyme_digitaldisciplineandcontrol</code></div>
         <div><strong>Developer:</strong> Keljo Mara</div>
-        <!-- Update the effective date below when publishing to GitHub Pages or keljo.me -->
-        <div><strong>Last Updated:</strong> 2026</div>
+        <div><strong>Last Updated:</strong> December 10, 2026</div>
       </div>
     </header>
 
     <div class="summary-box" role="region" aria-label="Privacy Summary">
       <h2>Short Version</h2>
       <p>
-        <strong>TYME does not collect, store, sell, or share any personal data.</strong>
+        <strong>TyME does not collect, store, sell, or share any personal data.</strong>
         The app works 100% offline on your device, requires no account, contains no advertisements,
         and includes zero third-party analytics, tracking, or crash-reporting SDKs.
       </p>
@@ -262,36 +261,36 @@
     <section class="card">
       <h2>1. Zero Data Collection &amp; Offline Architecture</h2>
       <p>
-        TYME – Digital Discipline and Control ("TYME", "we", "our") is built to protect your focus
+        TyME – Digital Discipline and Control ("TyME", "we", "our") is built to protect your focus
         without compromising your privacy.
       </p>
       <ul>
-        <li><strong>No Internet Access Required:</strong> TYME does not request the Android <code>INTERNET</code> permission and does not connect to any remote server.</li>
+        <li><strong>No Internet Access Required:</strong> TyME does not request the Android <code>INTERNET</code> permission and does not connect to any remote server.</li>
         <li><strong>No Accounts or Sign-In:</strong> You never create an account or submit your name, email address, phone number, or location inside the app.</li>
-        <li><strong>No Third-Party SDKs:</strong> TYME does not integrate advertising networks, behavioral analytics, telemetry, or third-party cloud storage libraries.</li>
+        <li><strong>No Third-Party SDKs:</strong> TyME does not integrate advertising networks, behavioral analytics, telemetry, or third-party cloud storage libraries.</li>
         <li><strong>Zero Data Sharing:</strong> Because no data leaves your device, we never sell, rent, or transfer user data to any third party.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>2. How TYME Uses Android Permissions &amp; Sensitive APIs</h2>
+      <h2>2. How TyME Uses Android Permissions &amp; Sensitive APIs</h2>
       <p>
-        To lock distracting apps reliably on Android, TYME requests specific system permissions.
+        To lock distracting apps reliably on Android, TyME requests specific system permissions.
         Every permission is used strictly on your device for the user-facing features described below:
       </p>
 
       <div class="perm-item">
-        <p class="perm-title">AccessibilityService API ("Instant Block Shield")</p>
+        <p class="perm-title">Optional AccessibilityService API ("Instant Block Shield")</p>
         <p>
-          TYME uses Android's <code>AccessibilityService</code> API strictly to detect window state
+          TyME uses Android's <code>AccessibilityService</code> API strictly to detect window state
           changes (<code>TYPE_WINDOW_STATE_CHANGED</code>) so it knows immediately when an app you
-          chose to lock is opened and can display the TYME lock screen without delay.
-          TYME is configured with <code>canRetrieveWindowContent="false"</code> and
+          chose to lock is opened and can display the TyME lock screen without delay.
+          TyME is configured with <code>canRetrieveWindowContent="false"</code> and
           <code>isAccessibilityTool="false"</code>.
-          <strong>TYME never reads, inspects, records, or transmits screen text, passwords,
+          <strong>TyME never reads, inspects, records, or transmits screen text, passwords,
           messages, notifications, keystrokes, or UI content</strong>, and never clicks or modifies
           content inside third-party apps. A prominent in-app disclosure is always shown before you
-          choose whether to enable this service.
+          choose whether to enable this optional service.
         </p>
       </div>
 
@@ -307,7 +306,7 @@
       <div class="perm-item">
         <p class="perm-title">Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</p>
         <p>
-          Used solely to display the TYME lock shield overlay on top of apps you have actively locked.
+          Used solely to display the TyME lock shield overlay on top of apps you have actively locked.
         </p>
       </div>
 
@@ -322,7 +321,7 @@
       <div class="perm-item">
         <p class="perm-title">Installed Launcher Apps Visibility</p>
         <p>
-          TYME lists launchable apps installed on your device solely so you can choose which apps to
+          TyME queries launchable apps installed on your device solely so you can choose which apps to
           lock, schedule, or view in on-device Screen Time Insights. Your installed app list stays
           strictly on your device.
         </p>
@@ -331,20 +330,21 @@
       <div class="perm-item">
         <p class="perm-title">Optional Device Administrator ("Session Protection" / <code>BIND_DEVICE_ADMIN</code>)</p>
         <p>
-          Used solely if enabled by you to help prevent impulsive uninstallation of TYME while a
-          focus lock session is active. TYME requests <strong>no destructive admin policies</strong>
+          Used solely if enabled by you to help prevent impulsive uninstallation of TyME while a
+          focus lock session is active. TyME requests <strong>no destructive admin policies</strong>
           (it cannot wipe your device, reset your password, lock your screen, or access your files).
-          You can disable Device Administrator access in Android Settings whenever no lock is active.
+          You can disable Session Protection anytime inside <strong>TyME Settings &rarr; Protection</strong>
+          or Android Settings whenever no lock is active.
         </p>
       </div>
 
       <div class="perm-item">
         <p class="perm-title">Notifications, Boot Recovery &amp; Vibration</p>
         <p>
-          <code>POST_NOTIFICATIONS</code> displays active lock timers and status alerts;
-          <code>RECEIVE_BOOT_COMPLETED</code> restores active focus locks and daily schedules after
-          your device restarts; <code>VIBRATE</code> powers optional haptic feedback when starting a
-          lock session.
+          <code>POST_NOTIFICATIONS</code> displays active lock timers and optional schedule/session
+          reminders; <code>RECEIVE_BOOT_COMPLETED</code> restores active focus locks and daily
+          schedules after your device restarts; <code>VIBRATE</code> powers optional haptic feedback
+          when starting a lock session.
         </p>
       </div>
     </section>
@@ -352,7 +352,7 @@
     <section class="card">
       <h2>3. Local Data Stored on Your Device</h2>
       <p>
-        TYME stores only the configuration data needed for the app to function, exclusively inside
+        TyME stores only the configuration data needed for the app to function, exclusively inside
         Android's app-private local storage (<code>SharedPreferences</code> with
         <code>MODE_PRIVATE</code>):
       </p>
@@ -360,22 +360,22 @@
         <li><strong>Active Focus Locks:</strong> Selected app package names, lock end timestamps, and temporary in-session block attempt counters (cleared when locks expire).</li>
         <li><strong>Daily Schedules:</strong> Schedule labels, time windows, repeat settings, and selected apps.</li>
         <li><strong>Focus Notes:</strong> Titles, reminder messages, pin states, and timestamps you write in the Notes tab.</li>
-        <li><strong>App Preferences:</strong> Theme selection, grace period, long-lock confirmation, haptic lock cues, and onboarding/tutorial completion flags.</li>
+        <li><strong>App Preferences:</strong> Theme selection, discipline toggles, reminder settings, and onboarding/tutorial completion flags.</li>
       </ul>
       <p>
-        All of this data stays on your device. Depending on your Android device settings, Android's
-        system backup feature may back up app preferences to your personal Google account unless
-        disabled in your device settings. TYME itself never accesses or transmits backups.
+        All of this data stays on your device. Sensitive local records (notes, schedules, and active
+        lock timers) are excluded from cloud backup, and TyME itself never accesses or transmits any
+        backup data.
       </p>
     </section>
 
     <section class="card">
       <h2>4. Voluntary Support &amp; Feedback Emails</h2>
       <p>
-        If you tap <strong>Email Support</strong> or <strong>Send Feedback</strong> inside TYME,
-        Android opens your own email client using a standard <code>mailto:</code> link. TYME does
+        If you tap <strong>Email Support</strong> or <strong>Send Feedback</strong> inside TyME,
+        Android opens your own email client using a standard <code>mailto:</code> link. TyME does
         not transmit emails automatically. The pre-filled draft may include basic device diagnostics
-        (device brand/model, Android version, and TYME app version) to help troubleshoot issues; you
+        (device brand/model, Android version, and TyME app version) to help troubleshoot issues; you
         can review, edit, or delete that text before sending.
       </p>
       <p>
@@ -391,8 +391,8 @@
         control over your data at all times:
       </p>
       <ul>
-        <li>Delete individual notes or schedules directly inside TYME at any time.</li>
-        <li>Clear all locally stored TYME data via Android's App Info settings or by uninstalling TYME (when no focus lock is active).</li>
+        <li>Delete individual notes or schedules directly inside TyME at any time.</li>
+        <li>Clear all notes or reset local app data from <strong>TyME Settings &rarr; Local data</strong> (or via Android's App Info settings / uninstalling TyME when no focus lock is active).</li>
         <li>If you previously contacted us by email, you may email us at any time to request deletion of your support correspondence.</li>
       </ul>
     </section>
@@ -400,8 +400,8 @@
     <section class="card">
       <h2>6. Children's Privacy</h2>
       <p>
-        TYME is a general productivity and digital-wellbeing tool designed for teens and adults
-        (ages 13 and older). Because TYME operates offline and collects no personal information,
+        TyME is a general productivity and digital-wellbeing tool designed for teens and adults
+        (ages 13 and older). Because TyME operates offline and collects no personal information,
         we do not knowingly collect personal data from children under 13 (or the applicable age of
         digital consent in your region).
       </p>
@@ -410,7 +410,7 @@
     <section class="card">
       <h2>7. Changes to This Privacy Policy</h2>
       <p>
-        If we update TYME's functionality or permissions in a future release, we will update this
+        If we update TyME's functionality or permissions in a future release, we will update this
         Privacy Policy and revise the "Last Updated" date at the top of this page. Any future
         version will remain transparent about all permissions used.
       </p>
@@ -419,10 +419,9 @@
     <section class="card">
       <h2>8. Contact Us</h2>
       <p>
-        If you have questions about this Privacy Policy, TYME's permissions, or your privacy,
+        If you have questions about this Privacy Policy, TyME's permissions, or your privacy,
         please contact the developer:
       </p>
-      <!-- Optional: replace support email with a permanent domain address (e.g. privacy@keljo.me) before publishing -->
       <ul>
         <li><strong>Developer:</strong> Keljo Mara</li>
         <li><strong>Email:</strong> <a href="mailto:michaeljoe.mara@ssu.edu.ph">michaeljoe.mara@ssu.edu.ph</a></li>
@@ -431,7 +430,7 @@
     </section>
 
     <footer>
-      &copy; 2026 Keljo Mara &middot; TYME – Digital Discipline and Control
+      &copy; 2026 Keljo Mara &middot; TyME – Digital Discipline and Control
     </footer>
   </main>
 </body>
